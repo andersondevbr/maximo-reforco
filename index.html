@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Máximo Reforço Escolar e Cursinho | Matrículas 2027 – Pau dos Ferros/RN</title>
+<meta name="description" content="Reforço escolar, Cursinho Pró-IFRN e Cursinho ENEM em Pau dos Ferros/RN. Aulas presenciais e on-line. Matrículas 2027 abertas com desconto até 31/12.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat+Brush&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#1747c9;
+  --azul-esc:#0b2a7a;
+  --azul-noite:#071a4d;
+  --ciano:#29a8e0;
+  --amarelo:#ffd21a;
+  --amarelo-esc:#f2b705;
+  --papel:#f6f8fd;
+  --linha:#d6e0f5;
+  --texto:#1b2848;
+  --cinza:#5b6785;
+  --zap:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Nunito',sans-serif;color:var(--texto);line-height:1.55;overflow-x:hidden;
+  background-color:#dfe7f5;
+  background-image:
+    radial-gradient(circle at 12% 8%,rgba(23,71,201,.16),transparent 40%),
+    radial-gradient(circle at 90% 35%,rgba(41,168,224,.14),transparent 38%),
+    radial-gradient(circle at 15% 75%,rgba(23,71,201,.12),transparent 40%),
+    radial-gradient(rgba(11,42,122,.10) 1.2px,transparent 1.2px);
+  background-size:100% 100%,100% 100%,100% 100%,22px 22px;
+  background-attachment:fixed;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+
+/* ====== tipografia de marca ====== */
+.anton{font-family:'Anton',sans-serif;letter-spacing:.5px;text-transform:uppercase;line-height:1}
+.pincel{font-family:'Caveat Brush',cursive}
+.faixa{display:inline-block;background:var(--amarelo);color:var(--azul-esc);padding:.15em .5em .1em;transform:rotate(-2deg);box-shadow:4px 4px 0 var(--azul-esc)}
+.faixa-azul{display:inline-block;background:var(--azul);color:#fff;padding:.15em .5em .1em;transform:rotate(-1.5deg)}
+
+/* papel de caderno */
+.caderno{
+  background-color:rgba(232,238,250,.75);
+  background-image:linear-gradient(rgba(23,71,201,.07) 1px,transparent 1px);
+  background-size:100% 34px;
+}
+
+/* ====== topo fixo ====== */
+.topo{position:sticky;top:0;z-index:50;background:rgba(236,241,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(23,71,201,.12)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px}
+.logo-x{font-family:'Anton',sans-serif;font-size:26px;color:var(--azul);letter-spacing:1px}
+.logo-x b{color:var(--ciano);font-weight:400}
+.marca small{display:block;font-size:10px;font-weight:800;color:var(--cinza);letter-spacing:1.5px;text-transform:uppercase;line-height:1.1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:900;border-radius:12px;padding:14px 22px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0;font-family:inherit;font-size:16px}
+.btn:hover{transform:translateY(-2px)}
+.btn-zap{background:var(--zap);color:#fff;box-shadow:0 6px 0 #179c4a}
+.btn-zap:active{transform:translateY(3px);box-shadow:0 2px 0 #179c4a}
+.btn-amarelo{background:var(--amarelo);color:var(--azul-esc);box-shadow:0 6px 0 var(--amarelo-esc)}
+.btn-borda{border:2px solid var(--azul);color:var(--azul);background:#fff}
+.topo .btn{padding:10px 16px;font-size:14px;box-shadow:0 4px 0 #179c4a}
+svg.ic{width:20px;height:20px;flex:none}
+
+/* ====== perfil (hero no formato do Instagram) ====== */
+.perfil{padding:48px 0 28px;position:relative}
+.perfil-cab{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.avatar{width:170px;height:170px;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
+.avatar-in{width:100%;height:100%;border-radius:50%;background:#fff;border:5px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.avatar-in .logo-x{font-size:40px}
+.avatar-in small{font-size:9px;font-weight:900;color:var(--azul);letter-spacing:1px;text-transform:uppercase;text-align:center;line-height:1.15}
+.user{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:800}
+.verif{width:20px;height:20px}
+.nome-perfil{font-weight:700;color:var(--cinza);margin:2px 0 12px}
+.stats{display:flex;gap:28px;margin-bottom:14px;flex-wrap:wrap}
+.stats div{font-size:15px;color:var(--cinza)}
+.stats b{color:var(--texto);font-size:18px;font-weight:900;display:block;line-height:1.1}
+@media (min-width:641px){.avatar{grid-row:1/3}.bio-mob{grid-column:2}.perfil-cab{row-gap:4px}}
+.cat{font-size:13px;color:var(--cinza);font-weight:700}
+.bio{font-size:16px;font-weight:600;margin-top:4px}
+.bio p{margin:2px 0}
+.perfil-acoes{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+
+/* chamada principal */
+.chamada{margin-top:36px;background:var(--azul);color:#fff;border-radius:24px;padding:42px 38px;position:relative;overflow:hidden}
+.chamada:before{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border:38px solid rgba(255,255,255,.08);border-radius:50%}
+.chamada:after{content:"X";font-family:'Anton';position:absolute;right:40px;bottom:-60px;font-size:300px;color:rgba(41,168,224,.25);line-height:1}
+.chamada h1{font-size:clamp(40px,7vw,82px);position:relative;z-index:1}
+.chamada h1 .ano{color:var(--amarelo)}
+.chamada .sub{font-size:clamp(18px,2.2vw,22px);max-width:600px;margin:18px 0 26px;position:relative;z-index:1;font-weight:600}
+.chamada .acoes{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.selo{position:absolute;z-index:2;right:34px;top:30px;background:var(--amarelo);color:var(--azul-esc);border-radius:50%;width:132px;height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(10deg);box-shadow:0 8px 0 var(--amarelo-esc);font-weight:900;line-height:1.05;font-size:13px}
+.selo .anton{font-size:34px}
+
+/* contagem */
+.contagem{display:flex;gap:10px;margin-top:26px;position:relative;z-index:1;flex-wrap:wrap;align-items:center}
+.contagem .cx{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px 12px;min-width:68px;text-align:center}
+.contagem .cx b{font-family:'Anton';font-size:28px;display:block;line-height:1.1}
+.contagem .cx span{font-size:11px;text-transform:uppercase;letter-spacing:1px;opacity:.85}
+.contagem .rot{font-weight:800;margin-right:6px}
+
+/* ====== destaques ====== */
+.destaques{padding:26px 0 8px}
+.destaques .wrap{display:flex;gap:26px;justify-content:center;flex-wrap:wrap}
+.dest{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--texto)}
+.dest .bola{width:84px;height:84px;border-radius:50%;padding:3px;border:2px solid #cfd8ee;transition:border-color .2s,transform .2s}
+.dest .bola div{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 30% 30%,#2e64f0,var(--azul-esc));display:flex;align-items:center;justify-content:center;color:#fff}
+.dest .bola svg{width:34px;height:34px}
+.dest:hover .bola{border-color:var(--amarelo);transform:scale(1.06)}
+
+/* abas */
+.abas{border-top:1px solid rgba(23,71,201,.15);margin-top:24px;display:flex;justify-content:center;gap:48px}
+.abas a{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:var(--cinza);padding:14px 0;border-top:2px solid transparent;margin-top:-1px}
+.abas a.on{color:var(--texto);border-top-color:var(--texto)}
+.abas svg{width:14px;height:14px}
+
+/* ====== seções ====== */
+section{padding:84px 0;scroll-margin-top:64px}
+.tit{text-align:center;margin-bottom:46px}
+.tit .pincel{font-size:28px;color:var(--azul)}
+.tit h2{font-size:clamp(34px,5vw,56px);color:var(--azul-esc);margin-top:6px}
+.tit p{color:var(--cinza);max-width:620px;margin:14px auto 0;font-size:17px}
+
+/* feed de serviços: cards no estilo dos posts */
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.post{background:#f4f7fd;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(11,42,122,.10);display:flex;flex-direction:column;transition:transform .2s}
+.post:hover{transform:translateY(-6px)}
+.post-arte{aspect-ratio:4/4.2;position:relative;background-color:#e3eafa;background-image:linear-gradient(rgba(23,71,201,.10) 1px,transparent 1px);background-size:100% 26px;padding:20px;overflow:hidden;display:flex;flex-direction:column}
+.post-arte:before{content:"";position:absolute;right:-40%;bottom:-30%;width:110%;height:75%;background:var(--azul);border-radius:50% 0 0 0;transform:rotate(-8deg)}
+.post-arte .tag-mat{position:relative;z-index:1;align-self:flex-start;font-family:'Anton';text-transform:uppercase;font-size:24px;line-height:1.05}
+.post-arte .tag-mat span{display:block;background:var(--azul);color:#fff;padding:3px 10px;width:max-content}
+.post-arte .tag-mat span+span{background:var(--amarelo);color:var(--azul-esc)}
+.post-arte .tag-mat em{display:block;font-style:normal;background:var(--azul);color:#fff;padding:3px 10px;width:max-content}
+.post-arte h3{position:relative;z-index:1;font-family:'Anton';text-transform:uppercase;font-size:30px;line-height:1.02;color:var(--azul-esc);margin-top:16px;max-width:70%}
+.post-arte .modal{position:relative;z-index:1;margin-top:8px;font-weight:900;font-size:13px;color:var(--azul)}
+.post-arte .icone{position:absolute;z-index:1;right:18px;bottom:44px;width:96px;height:96px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--azul);box-shadow:0 6px 0 var(--amarelo)}
+.post-arte .icone svg{width:50px;height:50px}
+.post-arte .desc-tira{position:absolute;z-index:1;left:0;right:0;bottom:0;background:var(--amarelo);color:var(--azul-esc);font-weight:900;font-size:13px;padding:7px 20px}
+.post-txt{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.post-txt p{color:var(--cinza);font-size:15px}
+.post-txt ul{list-style:none;display:grid;gap:6px;font-size:14px;font-weight:700}
+.post-txt li{display:flex;gap:8px}
+.post-txt li:before{content:"✓";color:var(--azul);font-weight:900}
+.post-txt .btn{margin-top:auto;padding:12px 16px;font-size:15px;box-shadow:0 5px 0 #179c4a}
+
+/* trilhas */
+.trilhas{background:var(--azul-noite);color:#fff;position:relative;overflow:hidden}
+.trilhas .tit h2{color:#fff}
+.trilhas .tit .pincel{color:var(--amarelo)}
+.trilhas .tit p{color:#b9c6ea}
+.trilha-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trilha{border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:28px;background:rgba(255,255,255,.04)}
+.trilha .num{font-family:'Anton';font-size:54px;color:var(--amarelo);line-height:1}
+.trilha h3{font-family:'Anton';font-size:26px;text-transform:uppercase;margin:8px 0}
+.trilha p{color:#c6d1ef;font-size:15px}
+.trilha .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.trilha .chips span{background:rgba(41,168,224,.18);color:#bfe6fa;border-radius:20px;padding:4px 12px;font-size:13px;font-weight:800}
+
+/* redação / resultados */
+.notas{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-bottom:34px}
+.nota{background:#f4f7fd;border-radius:16px;padding:18px 10px 14px;text-align:center;box-shadow:0 8px 20px rgba(11,42,122,.08);border-top:6px solid var(--azul);position:relative}
+.nota b{font-family:'Anton';font-size:42px;color:var(--azul-esc);line-height:1}
+.nota span{display:block;font-size:12px;font-weight:800;color:var(--cinza);margin-top:6px;line-height:1.2}
+.nota.top{border-top-color:var(--amarelo);background:var(--azul);}
+.nota.top b{color:var(--amarelo)}
+.nota.top span{color:#dbe4ff}
+.red-box{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:#f4f7fd;border-radius:24px;padding:36px;box-shadow:0 12px 40px rgba(11,42,122,.1)}
+.red-box h3{font-size:36px;color:var(--azul-esc)}
+.red-box p{color:var(--cinza);margin:12px 0 18px;font-size:16px}
+.folha{background:#fff;border:1px solid #dfe6f5;border-radius:8px;padding:22px 22px 22px 48px;position:relative;background-image:linear-gradient(#e4ebf8 1px,transparent 1px);background-size:100% 30px;background-position:0 14px;min-height:260px;box-shadow:6px 6px 0 var(--amarelo)}
+.folha:before{content:"";position:absolute;left:30px;top:0;bottom:0;width:2px;background:#f3a3a3}
+.folha .pincel{font-size:24px;color:var(--azul-esc);line-height:30px}
+.folha .nota-final{position:absolute;right:18px;bottom:14px;font-family:'Caveat Brush';color:#d62e2e;font-size:46px;transform:rotate(-8deg);border:3px solid #d62e2e;border-radius:50%;width:96px;height:96px;display:flex;align-items:center;justify-content:center}
+
+/* professores */
+.profs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.prof{background:#f4f7fd;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(11,42,122,.1)}
+.prof-topo{background:var(--azul);height:150px;position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.prof-topo:after{content:"X";font-family:'Anton';position:absolute;font-size:200px;color:rgba(255,255,255,.07);right:-10px;top:-50px}
+.prof-ini{width:112px;height:112px;border-radius:50%;background:#fff;border:5px solid var(--amarelo);margin-bottom:-40px;display:flex;align-items:center;justify-content:center;font-family:'Anton';font-size:44px;color:var(--azul);position:relative;z-index:1}
+.prof-txt{padding:54px 22px 26px;text-align:center}
+.prof-txt h3{font-family:'Anton';font-size:26px;text-transform:uppercase;color:var(--azul-esc)}
+.prof-txt .mat{display:inline-block;background:var(--amarelo);color:var(--azul-esc);font-weight:900;font-size:13px;padding:3px 12px;border-radius:20px;margin:6px 0 10px}
+.prof-txt p{color:var(--cinza);font-size:15px}
+.equipe-nota{text-align:center;margin-top:26px;color:var(--cinza);font-weight:700}
+
+/* diferenciais */
+.difs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.dif{background:#f4f7fd;border-radius:16px;padding:24px;border:1px solid rgba(23,71,201,.12)}
+.dif .ic-dif{width:52px;height:52px;border-radius:14px;background:var(--azul);color:var(--amarelo);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.dif .ic-dif svg{width:28px;height:28px}
+.dif h3{font-size:18px;font-weight:900;color:var(--azul-esc);margin-bottom:6px}
+.dif p{color:var(--cinza);font-size:15px}
+
+/* oferta */
+.oferta{background:linear-gradient(135deg,#f7cf2e,#efbd14);position:relative;overflow:hidden}
+.oferta .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.oferta h2{font-size:clamp(40px,6vw,72px);color:var(--azul-esc)}
+.oferta h2 .faixa-azul{margin-top:6px}
+.oferta p{font-size:18px;font-weight:700;color:var(--azul-esc);margin:18px 0 24px;max-width:520px}
+.form-box{background:#f4f7fd;border-radius:22px;padding:28px;box-shadow:10px 10px 0 var(--azul-esc)}
+.form-box h3{font-family:'Anton';text-transform:uppercase;font-size:26px;color:var(--azul-esc);margin-bottom:4px}
+.form-box small{color:var(--cinza);display:block;margin-bottom:16px;font-weight:600}
+.form-box label{display:block;font-weight:800;font-size:14px;margin:10px 0 5px}
+.form-box input,.form-box select{width:100%;padding:13px 14px;border-radius:10px;border:2px solid #dde4f3;font-family:inherit;font-size:15px;background:#f8faff}
+.form-box input:focus,.form-box select:focus{outline:none;border-color:var(--azul)}
+.form-box .btn{width:100%;margin-top:18px}
+.radios{display:flex;gap:8px}
+.radios label{flex:1;margin:0;border:2px solid #dde4f3;border-radius:10px;padding:10px;text-align:center;cursor:pointer;font-size:14px;background:#f8faff}
+.radios input{display:none}
+.radios input:checked+span{color:var(--azul)}
+.radios label:has(input:checked){border-color:var(--azul);background:#eef3ff}
+
+/* localização */
+.local{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;align-items:stretch}
+.local-info{background:var(--azul);color:#fff;border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.local-info h3{font-family:'Anton';font-size:32px;text-transform:uppercase}
+.local-item{display:flex;gap:14px;align-items:flex-start}
+.local-item .ic-dif{width:44px;height:44px;border-radius:12px;background:var(--amarelo);color:var(--azul-esc);display:flex;align-items:center;justify-content:center;flex:none}
+.local-item .ic-dif svg{width:22px;height:22px}
+.local-item b{display:block}
+.local-item span{color:#cdd8f5;font-size:15px}
+.mapa{border-radius:22px;overflow:hidden;min-height:340px;box-shadow:0 10px 30px rgba(11,42,122,.12)}
+.mapa iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:#f4f7fd;border-radius:14px;border:1px solid rgba(23,71,201,.12);padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;font-weight:900;font-size:17px;padding:18px 0;display:flex;justify-content:space-between;gap:12px;color:var(--azul-esc)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:'Anton';font-size:24px;color:var(--azul);line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{padding:0 0 18px;color:var(--cinza)}
+
+/* rodapé */
+footer{background:var(--azul-noite);color:#b9c6ea;padding:46px 0 100px;text-align:center}
+footer .logo-x{font-size:34px;color:#fff}
+footer p{margin-top:8px;font-size:14px}
+footer .redes{display:flex;justify-content:center;gap:12px;margin:18px 0}
+footer .redes a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:#fff}
+footer .redes svg{width:20px;height:20px}
+
+/* botão flutuante */
+.flutua{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--zap);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25);animation:pulsa 2.2s infinite}
+.flutua svg{width:32px;height:32px;color:#fff}
+@keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* animação de entrada */
+.rev{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.rev.vis{opacity:1;transform:none}
+
+/* responsivo */
+@media (max-width:980px){
+  .feed,.trilha-grid,.profs{grid-template-columns:repeat(2,1fr)}
+  .difs{grid-template-columns:repeat(2,1fr)}
+  .notas{grid-template-columns:repeat(4,1fr)}
+  .red-box,.oferta .wrap,.local{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .perfil{padding-top:28px}
+  .perfil-cab{grid-template-columns:auto 1fr;gap:18px}
+  .avatar{width:96px;height:96px;padding:3px}
+  .avatar-in{border-width:3px}
+  .avatar-in .logo-x{font-size:22px}
+  .avatar-in small{font-size:6px}
+  .user{font-size:18px}
+  .stats{gap:16px}
+  .stats b{font-size:16px}
+  .stats div{font-size:13px}
+  .bio-mob{grid-column:1/-1}
+  .chamada{padding:34px 22px 30px}
+  .selo{width:96px;height:96px;font-size:10px;right:14px;top:-18px;position:relative;float:right;margin:0 0 -40px 10px}
+  .selo .anton{font-size:24px}
+  .feed,.trilha-grid,.profs,.difs{grid-template-columns:1fr}
+  .notas{grid-template-columns:repeat(3,1fr)}
+  .abas{gap:26px}
+  .dest .bola{width:70px;height:70px}
+  .destaques .wrap{gap:16px}
+  .topo .marca small{display:none}
+  .red-box{padding:24px}
+  .local-info{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<!-- ícones reutilizados -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 23.9l6.2-1.6c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></symbol>
+  <symbol id="i-livro" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-lapis" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-prof" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-grade" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="m10 8 6 4-6 4z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 6v6l4 2"/></symbol>
+</svg>
+
+<!-- TOPO -->
+<header class="topo">
+  <div class="wrap">
+    <a href="#inicio" class="marca">
+      <span class="logo-x">MÁ<b>X</b>IMO</span>
+      <small>Reforço Escolar<br>e Cursinho</small>
+    </a>
+    <a class="btn btn-zap js-zap" data-msg="Olá! Vim pelo site e quero informações sobre as matrículas 2027 do Máximo." href="#">
+      <svg class="ic"><use href="#i-zap"/></svg> Matricule-se
+    </a>
+  </div>
+</header>
+
+<!-- PERFIL / HERO -->
+<section class="perfil" id="inicio" style="padding-bottom:28px">
+  <div class="wrap">
+    <div class="perfil-cab">
+      <div class="avatar"><div class="avatar-in"><span class="logo-x">MÁ<b>X</b>IMO</span><small>Reforço Escolar<br>e Cursinho</small></div></div>
+      <div>
+        <div class="user">maximoreforco
+          <svg class="verif" viewBox="0 0 24 24"><path fill="#0095f6" d="M12 1l2.6 2.2 3.4-.4.9 3.3 3 1.7-1.3 3.2 1.3 3.2-3 1.7-.9 3.3-3.4-.4L12 23l-2.6-2.2-3.4.4-.9-3.3-3-1.7L3.4 13 2.1 9.8l3-1.7.9-3.3 3.4.4z"/><path fill="#fff" d="m10.4 15.6-3.2-3.2 1.4-1.4 1.8 1.8 4.9-4.9 1.4 1.4z"/></svg>
+        </div>
+        <div class="nome-perfil">Máximo – Reforço • IFRN • ENEM</div>
+        <div class="stats">
+          <div><b>+340</b>publicações</div>
+          <div><b>+3,8 mil</b>seguidores</div>
+          <div><b>9,8</b>nota máx. redação IFRN</div>
+        </div>
+      </div>
+      <div class="bio bio-mob">
+        <div class="cat">Reforço escolar e cursinho • Pau dos Ferros/RN</div>
+        <p>📚 Reforço escolar, Cursinho Pró-IFRN e Cursinho ENEM</p>
+        <p>🏆 Preparação para transformar estudo em resultado!</p>
+        <p>👇🏼 Conheça o Máximo e fale com a gente:</p>
+        <div class="perfil-acoes">
+          <a class="btn btn-zap js-zap" data-msg="Olá! Vim pelo site e quero conhecer o Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Falar no WhatsApp</a>
+          <a class="btn btn-borda" href="https://www.instagram.com/maximoreforco/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-insta"/></svg> @maximoreforco</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="chamada">
+      <div class="selo"><span>Desconto na</span><span>matrícula até</span><span class="anton">31/12</span></div>
+      <div class="anton faixa" style="font-size:20px;margin-bottom:18px">Matrículas abertas</div>
+      <h1 class="anton">Nossos serviços<br>para <span class="ano">2027!</span></h1>
+      <p class="sub">Reforço do Fundamental ao Médio, Cursinho Pró-IFRN, Cursinho ENEM e cursos de Redação e Inglês. Aulas presenciais e on-line, com acompanhamento de perto do primeiro dia até a aprovação.</p>
+      <div class="acoes">
+        <a class="btn btn-amarelo js-zap" data-msg="Olá! Quero garantir minha vaga com desconto na matrícula 2027 do Máximo." href="#">Garantir minha vaga com desconto</a>
+        <a class="btn btn-borda" href="#servicos" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Ver os cursos</a>
+      </div>
+      <div class="contagem" id="contagem">
+        <span class="rot">O desconto acaba em:</span>
+        <div class="cx"><b id="cd-d">00</b><span>dias</span></div>
+        <div class="cx"><b id="cd-h">00</b><span>horas</span></div>
+        <div class="cx"><b id="cd-m">00</b><span>min</span></div>
+        <div class="cx"><b id="cd-s">00</b><span>seg</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTAQUES (iguais aos do Instagram) -->
+<nav class="destaques" aria-label="Destaques">
+  <div class="wrap">
+    <a class="dest" href="#servicos"><div class="bola"><div><svg><use href="#i-livro"/></svg></div></div>Serviços</a>
+    <a class="dest" href="#redacao"><div class="bola"><div><svg><use href="#i-lapis"/></svg></div></div>Redação</a>
+    <a class="dest" href="#localizacao"><div class="bola"><div><svg><use href="#i-pin"/></svg></div></div>Localização</a>
+    <a class="dest" href="#professores"><div class="bola"><div><svg><use href="#i-prof"/></svg></div></div>Professores</a>
+  </div>
+  <div class="wrap abas">
+    <a href="#servicos" class="on"><svg><use href="#i-grade"/></svg> Cursos</a>
+    <a href="#redacao"><svg><use href="#i-play"/></svg> Resultados</a>
+    <a href="#matricula"><svg><use href="#i-tag"/></svg> Matrícula</a>
+  </div>
+</nav>
+
+<!-- SERVIÇOS -->
+<section class="caderno" id="servicos">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">escolha a trilha certa para o seu objetivo</div>
+      <h2 class="anton">Matrículas abertas 2027</h2>
+      <p>Cada curso tem turma, professor e método pensados para uma etapa da vida escolar. Toque no curso e fale direto com a gente.</p>
+    </div>
+
+    <div class="feed">
+      <!-- Cursinho ENEM -->
+      <article class="post rev">
+        <div class="post-arte">
+          <div class="tag-mat"><span>Matrículas</span><span>Abertas</span><em>2027</em></div>
+          <h3>Cursinho ENEM</h3>
+          <div class="modal">On-line e presencial</div>
+          <div class="icone"><svg><use href="#i-prof"/></svg></div>
+          <div class="desc-tira">Desconto na matrícula até 31/12</div>
+        </div>
+        <div class="post-txt">
+          <p>Preparação focada e estratégica para elevar o seu desempenho rumo à aprovação. Prepare o seu futuro agora.</p>
+          <ul><li>Formato presencial ou on-line</li><li>Foco no que mais cai na prova</li><li>Acompanhamento de perto</li></ul>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre o Cursinho ENEM 2027 do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Cursinho ENEM</a>
+        </div>
+      </article>
+
+      <!-- Pró-IFRN -->
+      <article class="post rev">
+        <div class="post-arte">
+          <div class="tag-mat"><span>Matrículas</span><span>Abertas</span><em>2027</em></div>
+          <h3>Cursinho Pró-IFRN</h3>
+          <div class="modal">On-line e presencial</div>
+          <div class="icone"><svg><use href="#i-livro"/></svg></div>
+          <div class="desc-tira">Desconto na matrícula até 31/12</div>
+        </div>
+        <div class="post-txt">
+          <p>O IFRN pode ser o próximo capítulo da sua história. Base sólida para conquistar a vaga e transformar dedicação em aprovação.</p>
+          <ul><li>Preparação para a seleção do Técnico Integrado</li><li>Treino de redação com correção</li><li>Aulas presenciais e on-line</li></ul>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre o Cursinho Pró-IFRN 2027 do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Pró-IFRN</a>
+        </div>
+      </article>
+
+      <!-- Isolado de Matemática -->
+      <article class="post rev">
+        <div class="post-arte">
+          <div class="tag-mat"><span>Matrículas</span><span>Abertas</span><em>2027</em></div>
+          <h3>Isolado de Matemática ENEM</h3>
+          <div class="modal">Prof. Thiago • on-line e presencial</div>
+          <div class="icone"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h6M7 4v6M14 7h6M4 17l6-6M4 11l6 6M14 15h6M14 19h6"/></svg></div>
+          <div class="desc-tira">Desconto na matrícula até 31/12</div>
+        </div>
+        <div class="post-txt">
+          <p>Matemática no ENEM não precisa ser um bicho de sete cabeças. Para quem quer construir base, ganhar segurança e evoluir de verdade.</p>
+          <ul><li>Do básico ao nível da prova</li><li>Resolução de questões do ENEM</li><li>Aulas presenciais e on-line</li></ul>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre o Isolado de Matemática ENEM 2027 do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Isolado</a>
+        </div>
+      </article>
+
+      <!-- Reforço Fund 1 -->
+      <article class="post rev">
+        <div class="post-arte">
+          <div class="tag-mat"><span>Matrículas</span><span>Abertas</span><em>2027</em></div>
+          <h3>Reforço Escolar Fundamental 1</h3>
+          <div class="modal">Presencial</div>
+          <div class="icone"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2l3 6 6 1-4.5 4.5 1 6.5L12 17l-5.5 3 1-6.5L3 9l6-1z"/></svg></div>
+          <div class="desc-tira">Desconto na matrícula até 31/12</div>
+        </div>
+        <div class="post-txt">
+          <p>Cada criança recebe atenção, acompanhamento de perto e incentivo para evoluir no seu ritmo, com segurança e tranquilidade para toda a família.</p>
+          <ul><li>Turmas pequenas</li><li>Apoio nas tarefas e provas da escola</li><li>Retorno para os pais</li></ul>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre o Reforço Escolar Fundamental 1 do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Fundamental 1</a>
+        </div>
+      </article>
+
+      <!-- Reforço Fund 2 + Médio -->
+      <article class="post rev">
+        <div class="post-arte">
+          <div class="tag-mat"><span>Matrículas</span><span>Abertas</span><em>2027</em></div>
+          <h3>Reforço Fundamental 2 e Médio</h3>
+          <div class="modal">Médio: Matemática</div>
+          <div class="icone"><svg><use href="#i-livro"/></svg></div>
+          <div class="desc-tira">Desconto na matrícula até 31/12</div>
+        </div>
+        <div class="post-txt">
+          <p>Acompanhamos o desenvolvimento de perto, ajudando a construir bases sólidas, autonomia e confiança na rotina escolar.</p>
+          <ul><li>Reforço do 6º ao 9º ano</li><li>Ensino Médio com foco em Matemática</li><li>Rotina de estudos organizada</li></ul>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre o Reforço Escolar (Fundamental 2 / Ensino Médio) do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero o Reforço</a>
+        </div>
+      </article>
+
+      <!-- Redação + Inglês -->
+      <article class="post rev">
+        <div class="post-arte">
+          <div class="tag-mat"><span>Matrículas</span><span>Abertas</span><em>2027</em></div>
+          <h3>Redação e Inglês básico</h3>
+          <div class="modal">Profa. Andressa • Profa. Rayris</div>
+          <div class="icone"><svg><use href="#i-lapis"/></svg></div>
+          <div class="desc-tira">Desconto na matrícula até 31/12</div>
+        </div>
+        <div class="post-txt">
+          <p>Cursos específicos: Redação – Fundamentos da escrita, e Inglês nível básico. Aprender com confiança faz toda a diferença.</p>
+          <ul><li>Redação: técnica, clareza e prática</li><li>Inglês: começo simples e motivador</li><li>Turmas para várias idades</li></ul>
+          <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre os cursos de Redação e Inglês 2027 do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero Redação ou Inglês</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TRILHAS -->
+<section class="trilhas">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">do reforço à aprovação</div>
+      <h2 class="anton">Uma trilha para cada fase</h2>
+      <p>O aluno pode entrar no Máximo ainda criança e seguir com a gente até a vaga no IFRN ou na universidade.</p>
+    </div>
+    <div class="trilha-grid">
+      <div class="trilha rev"><div class="num">01</div><h3>Reforço escolar</h3><p>Base forte no Fundamental e no Médio para acompanhar a escola sem sufoco.</p><div class="chips"><span>Fundamental 1</span><span>Fundamental 2</span><span>Ensino Médio</span></div></div>
+      <div class="trilha rev"><div class="num">02</div><h3>Preparatórios</h3><p>Estratégia e prática para as seleções que abrem portas, no presencial ou on-line.</p><div class="chips"><span>Pró-IFRN</span><span>Cursinho ENEM</span><span>Isolado de Matemática</span></div></div>
+      <div class="trilha rev"><div class="num">03</div><h3>Cursos específicos</h3><p>Habilidades que fazem diferença em qualquer prova e na vida.</p><div class="chips"><span>Redação</span><span>Inglês básico</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REDAÇÃO / RESULTADOS -->
+<section class="caderno" id="redacao">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">orgulho que merece destaque 💙</div>
+      <h2 class="anton">Destaque na redação – IFRN</h2>
+      <p>Notas de alunos do Máximo na redação da seleção do IFRN – Campus Pau dos Ferros.</p>
+    </div>
+    <div class="notas rev">
+      <div class="nota top"><b>9,8</b><span>aluna Máximo</span></div>
+      <div class="nota top"><b>9,8</b><span>aluno Máximo</span></div>
+      <div class="nota top"><b>9,8</b><span>aluno Máximo</span></div>
+      <div class="nota"><b>9,5</b><span>aluno Máximo</span></div>
+      <div class="nota"><b>9,3</b><span>aluno Máximo</span></div>
+      <div class="nota"><b>8,9</b><span>aluno Máximo</span></div>
+      <div class="nota"><b>8,5</b><span>aluno Máximo</span></div>
+    </div>
+    <div class="red-box rev">
+      <div>
+        <div class="anton faixa" style="font-size:16px">Curso de Redação</div>
+        <h3 class="anton" style="margin-top:16px">Escrever bem não é dom. É técnica.</h3>
+        <p>No curso <b>Redação – Fundamentos da escrita</b>, com a Profa. Andressa, o aluno aprende a organizar as ideias, argumentar com clareza e escrever com segurança, com prática e correção de quem sabe guiar o processo.</p>
+        <a class="btn btn-zap js-zap" data-msg="Olá! Quero informações sobre o Curso de Redação 2027 do Máximo." href="#"><svg class="ic"><use href="#i-zap"/></svg> Quero escrever melhor</a>
+      </div>
+      <div class="folha">
+        <div class="pincel">Tema: ______________________</div>
+        <div class="pincel">Introdução com tese clara ✓</div>
+        <div class="pincel">Argumentos bem desenvolvidos ✓</div>
+        <div class="pincel">Coesão e repertório ✓</div>
+        <div class="pincel">Conclusão com proposta ✓</div>
+        <div class="nota-final">9,8</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFESSORES -->
+<section id="professores">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">quem está com você na sala</div>
+      <h2 class="anton">Nossos professores</h2>
+      <p>Uma equipe comprometida com o aprendizado de cada aluno, do reforço ao cursinho.</p>
+    </div>
+    <div class="profs">
+      <div class="prof rev"><div class="prof-topo"><div class="prof-ini">A</div></div><div class="prof-txt"><h3>Profa. Andressa</h3><span class="mat">Redação</span><p>Conduz o curso Redação – Fundamentos da escrita, com técnica, clareza e muita prática.</p></div></div>
+      <div class="prof rev"><div class="prof-topo"><div class="prof-ini">T</div></div><div class="prof-txt"><h3>Prof. Thiago</h3><span class="mat">Matemática ENEM</span><p>À frente do Isolado de Matemática, para quem quer base, segurança e evolução na prova.</p></div></div>
+      <div class="prof rev"><div class="prof-topo"><div class="prof-ini">R</div></div><div class="prof-txt"><h3>Profa. Rayris</h3><span class="mat">Inglês básico</span><p>Torna o começo no novo idioma simples e motivador, com o apoio certo em cada aula.</p></div></div>
+    </div>
+    <p class="equipe-nota rev">+ uma equipe completa de professores no Cursinho ENEM, Pró-IFRN e Reforço Escolar.</p>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="caderno" style="padding-top:70px">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">por que o Máximo</div>
+      <h2 class="anton">Estudo que vira resultado</h2>
+    </div>
+    <div class="difs">
+      <div class="dif rev"><div class="ic-dif"><svg><use href="#i-prof"/></svg></div><h3>Acompanhamento de perto</h3><p>O aluno não fica perdido: a equipe acompanha a evolução de cada um.</p></div>
+      <div class="dif rev"><div class="ic-dif"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M8 21h8M12 17v4"/></svg></div><h3>Presencial ou on-line</h3><p>Os preparatórios têm os dois formatos, para caber na rotina de quem estuda.</p></div>
+      <div class="dif rev"><div class="ic-dif"><svg><use href="#i-lapis"/></svg></div><h3>Redação forte</h3><p>Alunos com notas de 8,5 a 9,8 na redação da seleção do IFRN.</p></div>
+      <div class="dif rev"><div class="ic-dif"><svg><use href="#i-livro"/></svg></div><h3>Da base à aprovação</h3><p>Do Fundamental 1 ao ENEM: uma escola para todas as fases.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA / MATRÍCULA -->
+<section class="oferta" id="matricula">
+  <div class="wrap">
+    <div class="rev">
+      <div class="pincel" style="font-size:28px;color:var(--azul)">nova missão: desbloquear 2027</div>
+      <h2 class="anton">Garanta sua vaga<br><span class="faixa-azul">com desconto</span></h2>
+      <p>O desconto na matrícula vale só até <b>31 de dezembro</b>. Preencha ao lado e fale com a equipe do Máximo pelo WhatsApp em segundos.</p>
+      <div style="display:flex;gap:14px;align-items:center;font-weight:900;color:var(--azul-esc)"><svg class="ic" style="width:26px;height:26px"><use href="#i-relogio"/></svg> Vagas limitadas por turma</div>
+    </div>
+    <form class="form-box rev" id="form-mat">
+      <h3>Pré-matrícula 2027</h3>
+      <small>Você será direcionado ao WhatsApp com a mensagem pronta.</small>
+      <label for="f-nome">Nome do aluno</label>
+      <input id="f-nome" required placeholder="Ex.: Maria Souza">
+      <label for="f-curso">Curso de interesse</label>
+      <select id="f-curso" required>
+        <option value="">Selecione…</option>
+        <option>Cursinho ENEM</option>
+        <option>Cursinho Pró-IFRN</option>
+        <option>Isolado de Matemática ENEM</option>
+        <option>Reforço Escolar – Fundamental 1</option>
+        <option>Reforço Escolar – Fundamental 2</option>
+        <option>Reforço Escolar – Ensino Médio (Matemática)</option>
+        <option>Curso de Redação</option>
+        <option>Curso de Inglês (básico)</option>
+      </select>
+      <label>Formato</label>
+      <div class="radios">
+        <label><input type="radio" name="fmt" value="Presencial" checked><span>Presencial</span></label>
+        <label><input type="radio" name="fmt" value="On-line"><span>On-line</span></label>
+      </div>
+      <button class="btn btn-zap" type="submit"><svg class="ic"><use href="#i-zap"/></svg> Enviar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section id="localizacao">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">venha conhecer o Máximo</div>
+      <h2 class="anton">Localização</h2>
+    </div>
+    <div class="local rev">
+      <div class="local-info">
+        <h3>Máximo Reforço Escolar e Cursinho</h3>
+        <div class="local-item"><div class="ic-dif"><svg><use href="#i-pin"/></svg></div><div><b>Endereço</b><span>Rua Luiz França Maia, 28<br>Pau dos Ferros – RN</span></div></div>
+        <div class="local-item"><div class="ic-dif"><svg><use href="#i-zap"/></svg></div><div><b>WhatsApp</b><span>(84) 98162-5123</span></div></div>
+        <div class="local-item"><div class="ic-dif"><svg><use href="#i-insta"/></svg></div><div><b>Instagram</b><span>@maximoreforco</span></div></div>
+        <a class="btn btn-amarelo" href="https://www.google.com/maps/search/?api=1&query=Rua+Luiz+Fran%C3%A7a+Maia+28+Pau+dos+Ferros+RN" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+      <div class="mapa">
+        <iframe loading="lazy" title="Mapa do Máximo" src="https://maps.google.com/maps?q=Rua%20Luiz%20Fran%C3%A7a%20Maia%2028%2C%20Pau%20dos%20Ferros%20RN&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="caderno">
+  <div class="wrap">
+    <div class="tit rev">
+      <div class="pincel">tira-dúvidas</div>
+      <h2 class="anton">Perguntas frequentes</h2>
+    </div>
+    <div class="faq rev">
+      <details><summary>As aulas são presenciais ou on-line?</summary><p>Os preparatórios (Cursinho ENEM, Pró-IFRN e Isolado de Matemática) têm turmas presenciais e on-line. O reforço escolar acontece na sede, em Pau dos Ferros.</p></details>
+      <details><summary>Até quando vale o desconto na matrícula?</summary><p>O desconto na matrícula 2027 vale até 31 de dezembro. Depois dessa data, a matrícula segue o valor normal.</p></details>
+      <details><summary>Qual curso é o ideal para o meu filho?</summary><p>Depende da série e do objetivo. Fale com a gente no WhatsApp contando a série do aluno e o que ele precisa, e a equipe indica a melhor trilha.</p></details>
+      <details><summary>Como funciona o Cursinho Pró-IFRN?</summary><p>É a preparação para a seleção do Técnico Integrado do IFRN, com conteúdo da prova e treino de redação. Nossos alunos tiraram até 9,8 na redação da última seleção.</p></details>
+      <details><summary>Como faço a matrícula?</summary><p>Preencha a pré-matrícula aqui na página ou chame no WhatsApp (84) 98162-5123. Também atendemos pelo Direct do Instagram.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="wrap">
+    <span class="logo-x">MÁ<b>X</b>IMO</span>
+    <p>Reforço Escolar e Cursinho • Preparação para transformar estudo em resultado</p>
+    <div class="redes">
+      <a href="https://www.instagram.com/maximoreforco/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+      <a href="#" class="js-zap" data-msg="Olá! Vim pelo site do Máximo." aria-label="WhatsApp"><svg><use href="#i-zap"/></svg></a>
+    </div>
+    <p>Rua Luiz França Maia, 28 – Pau dos Ferros/RN</p>
+    <p style="margin-top:14px;opacity:.6">© <span id="ano"></span> Máximo Reforço Escolar e Cursinho</p>
+  </div>
+</footer>
+
+<a class="flutua js-zap" data-msg="Olá! Vim pelo site e quero informações sobre as matrículas 2027 do Máximo." href="#" aria-label="Falar no WhatsApp"><svg><use href="#i-zap"/></svg></a>
+
+<script>
+const FONE = '5584981625123';
+const zap = msg => 'https://wa.me/' + FONE + '?text=' + encodeURIComponent(msg);
+
+document.querySelectorAll('.js-zap').forEach(a => {
+  a.href = zap(a.dataset.msg);
+  a.target = '_blank';
+  a.rel = 'noopener';
+});
+
+document.getElementById('form-mat').addEventListener('submit', e => {
+  e.preventDefault();
+  const nome = document.getElementById('f-nome').value.trim();
+  const curso = document.getElementById('f-curso').value;
+  const fmt = document.querySelector('input[name=fmt]:checked').value;
+  window.open(zap(`Olá! Quero fazer a pré-matrícula 2027 no Máximo.\nAluno: ${nome}\nCurso: ${curso}\nFormato: ${fmt}`), '_blank');
+});
+
+// contagem até 31/12 23:59 (horário de Brasília)
+const fim = new Date('2026-12-31T23:59:59-03:00');
+const pad = n => String(n).padStart(2, '0');
+function tick() {
+  const r = fim - new Date();
+  if (r <= 0) { document.getElementById('contagem').style.display = 'none'; return; }
+  document.getElementById('cd-d').textContent = pad(Math.floor(r / 864e5));
+  document.getElementById('cd-h').textContent = pad(Math.floor(r / 36e5) % 24);
+  document.getElementById('cd-m').textContent = pad(Math.floor(r / 6e4) % 60);
+  document.getElementById('cd-s').textContent = pad(Math.floor(r / 1e3) % 60);
+}
+tick(); setInterval(tick, 1000);
+
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+// destaque de aba e animação de entrada
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.rev').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
